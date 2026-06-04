@@ -30,7 +30,7 @@ class TerminalModule(TerminalBase):
     ]
 
     terminal_stderr_re = [
-        re.compile(br"E10[0-7]"),
+        re.compile(br"^E10[0-7]"),
     ]
 
     def on_open_shell(self):
